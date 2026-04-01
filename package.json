@@ -1,0 +1,9 @@
+{
+  "name": "knifeon-notifications",
+  "version": "1.0.0",
+  "description": "Vercel backend for FCM notifications",
+  "main": "api/notify.js",
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}
